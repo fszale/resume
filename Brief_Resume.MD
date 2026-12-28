@@ -36,7 +36,7 @@ Principal engineer and Head of Engineering with 20+ years of experience building
 **Vice President of Engineering | 2022 - 2025**
 - Architected a 15+ TB data lake and warehouse platform, reducing analytics retrieval from 3+ weeks to 1 day.
 - Built ETL pipelines with Airflow, Spark, Data Fusion, and BigQuery, boosting integration speed by 75% and supporting $1M+ ARR growth.
-- Established data quality standards and CI/CD practices that reduced support tickets by 500%.
+- Established data quality standards and CI/CD practices that reduced support tickets by 80%.
 
 **Rocket Mortgage (Quicken Loans) - Detroit, MI**\
 **Principal Engineer / Team Lead, Data Science | 2017 - 2021**
