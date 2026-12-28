@@ -58,7 +58,7 @@
     (
       [Architected a 15+ TB data lake and warehouse platform, reducing analytics retrieval from 3+ weeks to 1 day.],
       [Built ETL pipelines with Airflow, Spark, Data Fusion, and BigQuery, boosting integration speed by 75% and supporting \$1M+ ARR growth.],
-      [Established data quality standards and CI/CD practices that reduced support tickets by 500%.],
+      [Established data quality standards and CI/CD practices that reduced support tickets by 80%.],
       [Expanded an omni-channel retail SaaS platform with AI-assisted personalization and modern data architecture.],
     ),
   )
